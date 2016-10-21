@@ -16,8 +16,10 @@ https://developer.mozilla.org/ja/docs/Tools/Remote_Debugging/Debugging_Firefox_D
 
 * 実機の`prefs.js`に以下を追加する。
 ```
+// リモートデバッグを有効化
 user_pref("devtools.debugger.force-local", false);
 user_pref("devtools.debugger.remote-enabled", true);
+// 確認ダイアログを表示しない
 user_pref("devtools.debugger.prompt-connection", false);
 ```
 * 実機でFirefoxを起動する。
