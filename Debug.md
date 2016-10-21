@@ -12,6 +12,8 @@
 
 https://developer.mozilla.org/ja/docs/Tools/Remote_Debugging/Debugging_Firefox_Desktop
 
+### 手順
+
 * 実機の`prefs.js`に以下を追加する。
 ```
 user_pref("devtools.debugger.force-local", false);
